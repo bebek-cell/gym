@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORGE GYM | Engineering Your Stronger Self</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">FORGE GYM</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#programs">Programs</a>
+            <a href="#calculator">BMI Tool</a>
+            <a href="#membership">Membership</a>
+        </div>
+        <a href="#membership" class="btn btn-nav">Join Now</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">EST. 2026</span>
+            <h1>FORGE YOUR<br><span class="text-highlight">STRONGER</span> SELF</h1>
+            <p>Precision training meets elite engineering. Gunakan data dan teknologi untuk mencapai performa puncak di pusat kebugaran tercanggih Mojokerto.</p>
+            <div class="hero-btns">
+                <a href="#programs" class="btn">Explore Programs</a>
+                <a href="#calculator" class="btn btn-outline">Analyze BMI</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="grid-2">
+            <div class="about-text">
+                <span class="tag-outline">OUR PHILOSOPHY</span>
+                <h2>Forged by Logic, Driven by Results</h2>
+                <p>Di Forge Gym, kami tidak hanya angkat beban. Kami mengintegrasikan prinsip engineering dan algoritma kebugaran untuk memastikan setiap tetes keringat Anda menghasilkan transformasi nyata.</p>
+                <ul class="features-list">
+                    <li>✓ High-Precision Equipment</li>
+                    <li>✓ Data-Driven Training</li>
+                    <li>✓ Elite Coaching System</li>
+                </ul>
+            </div>
+            <div class="about-visual">
+                <div class="image-frame">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=2070&auto=format&fit=crop" alt="Gym Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="section bg-darker">
+        <div class="section-header">
+            <h2>The Training Programs</h2>
+            <p>Pilih jalur transformasimu berdasarkan tujuan spesifik.</p>
+        </div>
+        <div class="programs-grid">
+            <div class="program-card">
+                <div class="card-num">01</div>
+                <h3>Body Building</h3>
+                <p>Kurikulum latihan hipertrofi untuk pembentukan otot maksimal.</p>
+            </div>
+            <div class="program-card">
+                <div class="card-num">02</div>
+                <h3>Power Lifting</h3>
+                <p>Fokus pada kekuatan murni melalui teknik Squat, Bench, dan Deadlift.</p>
+            </div>
+            <div class="program-card">
+                <div class="card-num">03</div>
+                <h3>Athletic Flow</h3>
+                <p>Kombinasi mobilitas dan ketahanan untuk performa harian yang lincah.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="section">
+        <div class="bmi-wrapper">
+            <div class="bmi-header">
+                <span class="tag">SYSTEMS MODULE</span>
+                <h2>BMI Health Analyzer</h2>
+                <p>Hitung komposisi tubuh Anda secara instan sebelum memulai program.</p>
+            </div>
+            
+            <div class="bmi-form">
+                <div class="input-row">
+                    <div class="input-box">
+                        <label>BERAT BADAN (KG)</label>
+                        <input type="number" id="weight" placeholder="Contoh: 75">
+                    </div>
+                    <div class="input-box">
+                        <label>TINGGI BADAN (CM)</label>
+                        <input type="number" id="height" placeholder="Contoh: 180">
+                    </div>
+                </div>
+                <button onclick="calculateBMI()" class="btn btn-full">Mulai Analisis</button>
+            </div>
+
+            <div id="bmi-result-area" class="bmi-result">
+                <div class="result-info">
+                    <p>SKOR BMI ANDA:</p>
+                    <h3 id="bmi-val">0.0</h3>
+                    <p id="bmi-status">NORMAL</p>
+                </div>
+                <div class="bmi-visual-bar">
+                    <div id="bmi-dot" class="bmi-pointer"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="membership" class="section bg-darker">
+        <div class="member-container">
+            <div class="section-header">
+                <span class="tag">JOIN THE ELITE</span>
+                <h2>Membership Enrollment</h2>
+                <p>Isi formulir untuk mendapatkan jadwal konsultasi gratis via WhatsApp.</p>
+            </div>
+
+            <form id="enrollmentForm" class="member-form">
+                <div class="form-grid">
+                    <div class="input-box">
+                        <label>NAMA LENGKAP</label>
+                        <input type="text" id="memberName" placeholder="Nama Anda" required>
+                    </div>
+                    <div class="input-box">
+                        <label>NOMOR WHATSAPP</label>
+                        <input type="tel" id="memberPhone" placeholder="0812xxxx" required>
+                    </div>
+                    <div class="input-box">
+                        <label>PILIH PAKET</label>
+                        <select id="memberPackage">
+                            <option value="Starter (1 Bulan)">Starter - 1 Bulan</option>
+                            <option value="Pro (3 Bulan)">Pro - 3 Bulan (Best Seller)</option>
+                            <option value="Elite (12 Bulan)">Elite - 1 Tahun</option>
+                        </select>
+                    </div>
+                    <div class="input-box">
+                        <label>GOAL UTAMA</label>
+                        <select id="memberGoal">
+                            <option value="Fat Loss">Fat Loss / Menurunkan BB</option>
+                            <option value="Muscle Gain">Muscle Gain / Bulking</option>
+                            <option value="Strength">Strength / Kekuatan</option>
+                        </select>
+                    </div>
+                    <div class="input-box full-width">
+                        <label>CATATAN KHUSUS (OPSIONAL)</label>
+                        <textarea id="memberNote" placeholder="Misal: Riwayat cedera atau kondisi medis..."></textarea>
+                    </div>
+                </div>
+                <button type="button" onclick="sendToWhatsApp()" class="btn btn-full">DAFTAR SEKARANG VIA WHATSAPP</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <a href="#" class="logo">FORGE GYM</a>
+            <p>High Performance Fitness Hub</p>
+            <div class="location">
+                <p>Mojokerto - Jombang Region, East Java</p>
+            </div>
+            <div class="credits">
+                <p>© 2026 FORGE GYM. Built by <span class="text-white">BlueForge Systems</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
